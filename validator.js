@@ -12,4 +12,4 @@ function isStrongPassword(password) {
 module.exports = {
   isValidEmail,
   isStrongPassword,
-};
+;
